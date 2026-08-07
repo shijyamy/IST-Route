@@ -1,0 +1,7 @@
+edit_distance==1.0.6
+nni==3.0
+numpy==2.3.2
+PyYAML==6.0.2
+torch==2.4.1
+torch_geometric==2.6.1
+tqdm==4.66.5

@@ -1,0 +1,26 @@
+data:
+  dataset: 'pickup_jl'
+  min_task_num: 0
+  max_task_num: 25
+  max_time_steps: 12
+  pad_value: 24
+  dataset_path: "data"
+
+task:
+  cuda_id: 7
+  batch_size: 64
+  is_test: True
+  tqdm_disable: True
+
+model:
+  model: 'ISTRoute'
+  node_feature_dim: 8
+  hidden_size: 64
+  delta_t_dim: 16
+
+  target_epochs: 200
+  lr: 0.0001
+  early_stop: 10
+  wd: 0.01
+
+  model_path: None
